@@ -15,10 +15,10 @@ A comprehensive HealthKit wrapper built with **Expo Modules API** and **Swift**,
 - **Works with EAS Build** - Seamless cloud builds without native code editing
 
 ### ⚡ Built with Modern Technology
-- **100% Swift** - Written in Swift 5.4+ using latest iOS APIs with async/await
+- **100% Swift** - Written in Swift 5.9 using latest iOS APIs with async/await
 - **Expo Modules API** - First-class Expo integration with automatic type generation
 - **TypeScript-first** - Comprehensive TypeScript definitions with JSDoc comments
-- **iOS 13.4+** - Leverages modern HealthKit capabilities
+- **iOS 16.4+** - Leverages modern HealthKit capabilities
 
 ### 🎯 Developer Experience
 - **Simple API** - Intuitive, promise-based API with async/await support
@@ -33,9 +33,9 @@ npx expo install @kayzmann/expo-healthkit
 ```
 
 **Compatible with:**
-- Expo SDK 52+
-- React Native 0.76+
-- iOS 13.4+
+- Expo SDK 56+
+- React Native as bundled with Expo SDK 56+
+- iOS 16.4+
 
 ## ⚙️ Configuration
 
@@ -324,9 +324,9 @@ The module supports 50+ data types including:
 
 ## 🔧 Requirements
 
-- **iOS:** 13.4 or higher
-- **Expo SDK:** 52 or higher
-- **React Native:** 0.76 or higher
+- **iOS:** 16.4 or higher (enforced by the module podspec)
+- **Expo SDK:** 56 or higher
+- **React Native:** the version bundled with your Expo SDK
 - **Device:** Physical iOS device (HealthKit doesn't work on simulator)
 - **Apple Developer:** HealthKit capability enabled in your provisioning profile
 
